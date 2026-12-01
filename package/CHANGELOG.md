@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.4
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 0.9.3
 - New option `CritUsesMidDamage` (on by default): a crit ignores the game's random damage roll and uses the middle of your pickaxe skill's damage range before multiplying, so crits are never weak. / Nova opção `CritUsesMidDamage` (ligada por padrão): o crítico ignora o sorteio de dano do jogo e usa o meio da faixa de dano da sua habilidade de picareta antes de multiplicar, então ele nunca sai fraco.
 - README: links for bugs and suggestions. / README: links para bugs e sugestões.

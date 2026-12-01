@@ -2,7 +2,7 @@
 
 **[English](#english) · [Português](#português)**
 
-![Critical hit on a copper deposit: a flash and a big yellow damage number](https://raw.githubusercontent.com/Felihens/OreWeakSpots/main/docs/screenshots/1-critico.png)
+![Critical hit on a copper deposit: a flash and a big yellow damage number](https://raw.githubusercontent.com/AbsollKeeper/OreWeakSpots/main/docs/screenshots/1-critico.png)
 
 ---
 
@@ -68,7 +68,7 @@ Drop `.wav` or `.ogg` files into `BepInEx/plugins/OreWeakSpots/SFX`. With `CritS
 
 ### Bugs & suggestions
 
-Found a bug or have an idea? Open an [issue](https://github.com/Felihens/OreWeakSpots/issues) or start a [discussion](https://github.com/Felihens/OreWeakSpots/discussions) on GitHub.
+Found a bug or have an idea? Open an [issue](https://github.com/AbsollKeeper/OreWeakSpots/issues) or start a [discussion](https://github.com/AbsollKeeper/OreWeakSpots/discussions) on GitHub.
 
 ### Notes
 
@@ -140,7 +140,7 @@ Coloque arquivos `.wav` ou `.ogg` na pasta `BepInEx/plugins/OreWeakSpots/SFX`. C
 
 ### Bugs e sugestões
 
-Achou um bug ou tem uma ideia? Abra uma [issue](https://github.com/Felihens/OreWeakSpots/issues) ou comece uma [discussão](https://github.com/Felihens/OreWeakSpots/discussions) no GitHub.
+Achou um bug ou tem uma ideia? Abra uma [issue](https://github.com/AbsollKeeper/OreWeakSpots/issues) ou comece uma [discussão](https://github.com/AbsollKeeper/OreWeakSpots/discussions) no GitHub.
 
 ### Observações
 
